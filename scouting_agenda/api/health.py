@@ -53,11 +53,9 @@ async def root(request: Request):
         )
 
     return templates.TemplateResponse(
+        request,
         "embed.html",
-        {
-            "request": request,
-            "calendars": calendar_configs,
-        },
+        {"calendars": calendar_configs},
     )
 
 
