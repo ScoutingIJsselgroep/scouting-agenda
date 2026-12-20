@@ -309,8 +309,8 @@ Voeg Prometheus metrics toe aan server.py:
 ```python
 from prometheus_client import Counter, Histogram, generate_latest
 
-calendar_requests = Counter('calendar_requests_total', 'Total calendar requests', ['calendar'])
-response_time = Histogram('response_time_seconds', 'Response time')
+calendar_requests = Counter("calendar_requests_total", "Total calendar requests", ["calendar"])
+response_time = Histogram("response_time_seconds", "Response time")
 ```
 
 ## Backup & Restore
